@@ -1,1 +1,1 @@
-Welcome to the psc4j8-8 wiki!
+Welcome to the PscC wiki!
